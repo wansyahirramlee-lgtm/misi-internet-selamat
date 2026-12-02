@@ -1,0 +1,16 @@
+{
+  "layout": {
+    "terminalY": 110,
+    "optionsY": 690
+  },
+  "theme": {
+    "bgColor": "#071014",
+    "panelColor": "#0d1b22",
+    "accentColor": "#22f0a8",
+    "warnColor": "#ffb84d",
+    "dangerColor": "#ff5566"
+  },
+  "gameplay": {
+    "scanlines": true
+  }
+}
