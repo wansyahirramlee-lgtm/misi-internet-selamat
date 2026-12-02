@@ -244,3 +244,4 @@ function run(mode) {
 // The platform boots the game by calling window.run(mode); publishing bundles
 // game.js into an IIFE, so run must be assigned to window explicitly.
 window.run = run;
+run('play');
